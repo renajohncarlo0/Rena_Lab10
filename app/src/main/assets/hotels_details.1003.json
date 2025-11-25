@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1003,
+    "hotel_name": "Chalet de 3 chambres a Les Allues",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":7.0},{"Facilities":7.2},{"Cleanliness":7.0}
+        ],
+        "reviews_objects" : [
+            {"username":"Elena","country":"Italy","review_text":"Nice chalet with 3 bedrooms. Good location for skiing."},
+            {"username":"Tom","country":"Canada","review_text":"Comfortable stay, family-friendly."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10030000,
+            "room_type": "3-Bedroom Chalet",
+            "room_bed_type" : "3 single beds" ,
+            "room_total_number_of_guests" : 3,
+            "room_features" : ["Chalet","3 bedrooms","Ski distance 3.2km","Private kitchen","Dishwasher","Mountain view"],
+            "room_price_for_one_night" : 150
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1001,
+    "hotel_name": "Duplex - Plein sud - Pied des pistes - 50m2 - Mottaret",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":9.2},{"Facilities":9.1},{"Cleanliness":9.3}
+        ],
+        "reviews_objects" : [
+            {"username":"Anna","country":"Germany","review_text":"Excellent location, very close to the slopes. The duplex was spacious and well-equipped."},
+            {"username":"Pierre","country":"France","review_text":"Perfect for skiing, right at the foot of the pistes. Highly recommend!"}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10010000,
+            "room_type": "Duplex Apartment - South Facing",
+            "room_bed_type" : "2 double beds" ,
+            "room_total_number_of_guests" : 4,
+            "room_features" : ["Duplex","50 m²","South facing","Ski-in/ski-out","Private kitchenette","Dishwasher","Flat-screen TV"],
+            "room_price_for_one_night" : 180
+        }
+    ]
+}

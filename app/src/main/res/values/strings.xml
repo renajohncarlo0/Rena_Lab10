@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TheAlpsHotels</string>
+    <string name="title_activity_user_icon">userIcon</string>
+    <string name="title_activity_hotel_details">HotelDetails</string>
+</resources>

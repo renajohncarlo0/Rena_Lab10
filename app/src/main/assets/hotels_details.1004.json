@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1004,
+    "hotel_name": "Résidence Premium L'Hévana",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":7.8},{"Facilities":7.9},{"Cleanliness":7.8}
+        ],
+        "reviews_objects" : [
+            {"username":"Lucas","country":"Belgium","review_text":"Premium residence with good facilities. Convenient location."},
+            {"username":"Maria","country":"Spain","review_text":"Comfortable and modern. Good value."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10040000,
+            "room_type": "Premium Apartment",
+            "room_bed_type" : "1 double bed" ,
+            "room_total_number_of_guests" : 2,
+            "room_features" : ["Premium","Apartment","Ski distance 3.8km","Private kitchenette","Dishwasher","Flat-screen TV"],
+            "room_price_for_one_night" : 140
+        }
+    ]
+}

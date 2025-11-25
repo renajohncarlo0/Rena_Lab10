@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1005,
+    "hotel_name": "L'Hévana - maeva Home - Appartement",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":8.1},{"Facilities":8.0},{"Cleanliness":8.3}
+        ],
+        "reviews_objects" : [
+            {"username":"Isabelle","country":"France","review_text":"Good apartment from maeva. Well-equipped and comfortable."},
+            {"username":"David","country":"USA","review_text":"Nice stay, good location."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10050000,
+            "room_type": "Maeva Apartment",
+            "room_bed_type" : "2 single beds" ,
+            "room_total_number_of_guests" : 2,
+            "room_features" : ["Apartment","Ski distance 3.8km","Private kitchen","Dishwasher","Flat-screen TV","Balcony"],
+            "room_price_for_one_night" : 130
+        }
+    ]
+}

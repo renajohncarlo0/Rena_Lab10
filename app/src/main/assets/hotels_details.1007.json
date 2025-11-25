@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1007,
+    "hotel_name": "Superbe Appartement au Plateau Rond",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":6.8},{"Facilities":6.9},{"Cleanliness":6.9}
+        ],
+        "reviews_objects" : [
+            {"username":"Nicolas","country":"France","review_text":"Superb apartment at Plateau Rond. Excellent location."},
+            {"username":"Emma","country":"Australia","review_text":"Beautiful apartment, well-appointed."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10070000,
+            "room_type": "Plateau Rond Apartment",
+            "room_bed_type" : "2 double beds" ,
+            "room_total_number_of_guests" : 4,
+            "room_features" : ["Apartment","Ski distance 3.7km","Private kitchenette","Dishwasher","Flat-screen TV","Mountain view"],
+            "room_price_for_one_night" : 170
+        }
+    ]
+}

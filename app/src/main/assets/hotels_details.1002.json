@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1002,
+    "hotel_name": "Meribel le chalet d'eugénie",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":7.5},{"Facilities":7.6},{"Cleanliness":7.9}
+        ],
+        "reviews_objects" : [
+            {"username":"Sophie","country":"Switzerland","review_text":"Charming chalet with mountain views. Very close to the slopes."},
+            {"username":"Mark","country":"UK","review_text":"Cozy and well-maintained. Great for a ski holiday."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10020000,
+            "room_type": "Chalet Room",
+            "room_bed_type" : "1 king bed" ,
+            "room_total_number_of_guests" : 2,
+            "room_features" : ["Chalet","Mountain view","Ski access","Private bathroom","Flat-screen TV"],
+            "room_price_for_one_night" : 120
+        }
+    ]
+}

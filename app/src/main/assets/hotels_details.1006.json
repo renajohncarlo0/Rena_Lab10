@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1006,
+    "hotel_name": "La Belette - Duplex au charme savoyard avec vue sur la montagne",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":6.5},{"Facilities":6.8},{"Cleanliness":6.6}
+        ],
+        "reviews_objects" : [
+            {"username":"Jean","country":"France","review_text":"Charming duplex with mountain view. Authentic Savoyard style."},
+            {"username":"Laura","country":"Netherlands","review_text":"Unique and cozy. Great views."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10060000,
+            "room_type": "Savoyard Duplex",
+            "room_bed_type" : "1 double bed, 1 sofa bed" ,
+            "room_total_number_of_guests" : 4,
+            "room_features" : ["Duplex","Savoyard charm","Mountain view","Ski distance 1.8km","Private kitchen","Dishwasher"],
+            "room_price_for_one_night" : 160
+        }
+    ]
+}

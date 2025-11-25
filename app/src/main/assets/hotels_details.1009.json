@@ -1,0 +1,23 @@
+{
+    "hotel_id": 1009,
+    "hotel_name": "L'Appart à Méribel",
+    "guest_reviews" : {
+        "ratings_categories" : [
+            {"Staff":7.0},{"Facilities":7.0},{"Cleanliness":7.0}
+        ],
+        "reviews_objects" : [
+            {"username":"Alice","country":"UK","review_text":"Nice apartment in Meribel. Good for skiing."},
+            {"username":"Robert","country":"Germany","review_text":"Comfortable and convenient."}
+        ]
+    },
+    "rooms" : [
+        {
+            "room_id":10090000,
+            "room_type": "Meribel Apartment",
+            "room_bed_type" : "1 king bed" ,
+            "room_total_number_of_guests" : 2,
+            "room_features" : ["Apartment","Ski distance 6.2km","Private kitchen","Dishwasher","Flat-screen TV"],
+            "room_price_for_one_night" : 125
+        }
+    ]
+}
